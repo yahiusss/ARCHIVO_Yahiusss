@@ -10,7 +10,7 @@ public class Crear_metodo_sumar {
 		int resultado = sumar(a,b);
 		
 		System.out.printf("la suma de %d y %d es: %d"  , a, b, resultado);
-		System.out.printf("\nla suma de " +a+" y "+b+" es: "+resultado);
+		System.out.print("\nla suma de " +a+" y "+b+" es: "+resultado);
 
 	}
 

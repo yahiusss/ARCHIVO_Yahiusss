@@ -10,8 +10,7 @@ public class SwitchNumeroOperacionMetodos {
 		Scanner sc=new Scanner(System.in);
 		int opcion;
 		
-		do { 
-					System.out.println();
+		do { 				
 					System.out.println("***** menu*****");
 					System.out.println("1 - metodo para la suma dos numeros");
 					System.out.println("2 - metodo para la resta de dos numeros");
@@ -23,17 +22,19 @@ public class SwitchNumeroOperacionMetodos {
 					
 					
 					switch(opcion) {
-										case 1:sumarNumeros(sc);break;
-										case 2:restarNumeros(sc);break;
-										case 3:salir();break;
-										default: System.out.println("opcion no valida, elije bien...");
-									}
-					
+									case 1:sumarNumeros(sc);break;
+									case 2:restarNumeros(sc);break;
+									case 3:salir();break;
+									default: System.out.println("opcion no valida, elije bien...");
+									}		
 			}
 		
-		while (opcion >0 && opcion <=4);
-			sc.close();
+		while (opcion >0 && opcion <6);
+				sc.close();
 }
+	
+	
+	
 		private static void restarNumeros(Scanner sc) {
 		
 			double num1, num2;
